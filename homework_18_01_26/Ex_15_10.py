@@ -1,0 +1,1 @@
+[print(len(line.rstrip())) for line in open('file.txt', 'r')]

@@ -1,0 +1,3 @@
+all = list(map(int, input().split()))
+
+print(max(all) - min(all))
